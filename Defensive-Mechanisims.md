@@ -16,7 +16,7 @@ In it's normal operating mode, shutting down a Gerbil-powered attack simply invo
 Unlike Virus Mode, when a computer becomes infected, a batch script is launch that highly resembles a fork bomb. Not only will it attempt to bomb the computer's CPU and RAM resources, but it will also attempt to spam the network with fake TCP/UDP packets in order to exponentially increase the difficulty of tracing a Gerbil attack using a packet sniffer.
 
 ## Lethal mode (in planning)
-This mode is similar to Kamikaze mode, except the damage it deals is permanent. When it gains access to a node, it will attempt to destroy critical system files. It will knock down security barriers (file permissions, UAC, etc...) and firewalls. Once the system is destroyed, it will wipe the boot partition and reboot the system.
+This mode is similar to Kamikaze mode, except the damage it deals is permanent. This mode will attempt to destroy anything it infects When it gains access to a node, it will attempt to destroy critical system files. It will knock down security barriers (file permissions, UAC, etc...) and firewalls. Once the system is destroyed, it will wipe the boot partition and reboot the system. If it has the ability to do so, it will also attempt to destroy or bring offline any network hardware that it has access to.
 
 ## Port Blockading (in planning)
 While Gerbil is running on a computer, it will force bind to remote control ports like RDP and WinRM to avoid an administrator remotely shutting down the Gerbil application.
