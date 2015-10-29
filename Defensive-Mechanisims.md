@@ -1,0 +1,24 @@
+Here is a list of currently implemented (and in planning) defense mechanisms incorporated into Gerbil.
+
+## SCOM (in planning)
+System Center is a Microsoft solution to monitor hundreds or thousands of workstations on a network. When a workstation is infected, running slow or is running out of disk space, it will notify a network administrator. When it is finished, the SCOM module will be able to detect when a workstation is sending an infection report (being attacked and infected by Gerbil) and inject an "all clear" message, thereby delaying or removing threat of administrator action against Gerbil.
+
+If another attacker detects that an administrator is attempting to take down the Gerbil-powered attack, it will send massive amounts of packets to SCOM creating fake issues for devices on the network. This will make it difficult to find which devices on the network are actually infecting, slowing down the take-down effort.
+
+## Power Protection (Implemented, no triggers yet)
+Wake-on-Lan is a mechanism used to turn on computers on your network by sending a special packet over UDP. Should a network administrator attempt to force power-off a Gerbil-infected server, the PP module will spam the network with magic packets to turn it back on. Note that this does not work with virtual machines.
+
+## Virus mode (in planning)
+In it's normal operating mode, shutting down a Gerbil-powered attack simply involves shutting down the workstation launching the attack (or blocking it's network access). Virus mode overcomes this issue. Once Gerbil gains control of a system, it will deploy a copy of itself (using a scrambled fingerprint to avoid detection by AV software). From there it will launch it, creating a virus that spreads until all devices on the network are infected or deemed "dumb devices".
+
+## Kamikaze mode (in planning)
+Unlike Virus Mode, when a computer becomes infected, a batch script is launch that highly resembles a fork bomb. Not only will it attempt to bomb the computer's CPU and RAM resources, but it will also attempt to spam the network with fake TCP/UDP packets in order to exponentially increase the difficulty of tracing a Gerbil attack using a packet sniffer.
+
+## Port Blockading (in planning)
+While Gerbil is running on a computer, it will force bind to remote control ports like RDP and WinRM to avoid an administrator remotely shutting down the Gerbil application.
+
+## SNMP Scrambling (in planning)
+Once Gerbil gains control of a system, before it deploys a bomb or a clone, it will attempt to scramble the device's SNMP information. This will make it extremely difficult for an administrator to locate the physical device and perform a manual device destruction or shutdown.
+
+## Risk Analysis (in planning)
+Before Gerbil begins the first attack (no nodes are infected yet), it will scan the network to see exactly what it is up against. If it detects SCOM packets, it will launch the SCOM monitor to scan for SC alerts.
