@@ -26,3 +26,6 @@ Before Gerbil begins the first attack (no nodes are infected yet), it will scan 
 
 ## System control (in planning)
 Once Gerbil takes control of a system, and it deems that the device is a workstation, it will disable device input, close all programs (except for alert software like SC), then blank-out or display a full-screen image on the device. Based on remote control software found in classrooms.
+
+## Focus Analyzer (in planning)
+If Gerbil detects that a network administrator is attempting to shut down an infected node, it will order several infected nodes to redirect their attacks to the administrator's node. Thereby halting or heavily delaying the take-down effort.
