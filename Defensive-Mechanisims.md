@@ -25,3 +25,6 @@ Once Gerbil gains control of a system, before it deploys a bomb or a clone, it w
 
 ## Risk Analysis (in planning)
 Before Gerbil begins the first attack (no nodes are infected yet), it will scan the network to see exactly what it is up against. If it detects SCOM packets, it will launch the SCOM monitor to scan for SC alerts.
+
+## System control (in planning)
+Once Gerbil takes control of a system, and it deems that the device is a workstation, it will disable device input, close all programs (except for alert software like SC), then blank-out or display a full-screen image on the device. Based on remote control software found in classrooms.
