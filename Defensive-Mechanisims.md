@@ -37,3 +37,6 @@ If Gerbil detects that a network administrator is attempting to shut down an inf
 
 ## User Lockdown (in planning)
 Once a Windows or Linux device is infected, it will intentionally lock itself out of all other user accounts on the system by trying incorrect passwords, blocking out remote connection and system control. If it detects that the system uses AD/LDAP, it will not fire since locking out user accounts on other devices will possibly shut down other Gerbil sessions.
+
+## DHCP Collider (in planning)
+If Gerbil detects that it has successfully infected a DHCP server, it wait until either all nodes are infected or a "code red" is sent out (administrator is attempting to take down Gerbil attack). Once triggered, it will reassign all network devices in a way that their network addresses overlap, causing network collisions and network access grinding to a halt. In addition, this will confuse routers and smart switches, clogging up the network channels.
