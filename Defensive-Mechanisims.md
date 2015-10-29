@@ -1,4 +1,4 @@
-Here is a list of currently implemented (and in planning) defense mechanisms incorporated into Gerbil.
+# List of Gerbil's Defensive Mechanisms
 
 ## Gerbil Engine (Implemented, still building)
 At the core of Gerbil is the underlying AI engine. This AI (referred to as the GE), has the ability to learn from it's mistakes. It can adapt to new protocol changes and be able to identify proprietary naming conventions used by specific organizations.
