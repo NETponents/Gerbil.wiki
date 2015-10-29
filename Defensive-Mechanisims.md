@@ -1,5 +1,8 @@
 Here is a list of currently implemented (and in planning) defense mechanisms incorporated into Gerbil.
 
+## Gerbil Engine (Implemented, still building)
+At the core of Gerbil is the underlying AI engine. This AI (referred to as the GE), has the ability to learn from it's mistakes. It can adapt to new protocol changes and be able to identify proprietary naming conventions used by specific organizations.
+
 ## SCOM (in planning)
 System Center is a Microsoft solution to monitor hundreds or thousands of workstations on a network. When a workstation is infected, running slow or is running out of disk space, it will notify a network administrator. When it is finished, the SCOM module will be able to detect when a workstation is sending an infection report (being attacked and infected by Gerbil) and inject an "all clear" message, thereby delaying or removing threat of administrator action against Gerbil.
 
