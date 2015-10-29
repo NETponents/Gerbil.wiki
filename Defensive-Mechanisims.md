@@ -29,3 +29,6 @@ Once Gerbil takes control of a system, and it deems that the device is a worksta
 
 ## Focus Analyzer (in planning)
 If Gerbil detects that a network administrator is attempting to shut down an infected node, it will order several infected nodes to redirect their attacks to the administrator's node. Thereby halting or heavily delaying the take-down effort.
+
+## User Lockdown (in planning)
+Once a Windows or Linux device is infected, it will intentionally lock itself out of all other user accounts on the system, blocking out remote connection and system control.
