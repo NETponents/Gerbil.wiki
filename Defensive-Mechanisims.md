@@ -1,10 +1,12 @@
+Unlike other software of its category, Gerbil is an aggressive attacker. When launched with specific arguments, it can range its attacks from brute-force password breaking to destroying critical system data. Should it detect that someone or something is attempting to impede its progress, it has multiple defensive mechanisms to delay or stop an administrative shutdown.
+
 ## Gerbil Engine (Implemented, still building)
 At the core of Gerbil is the underlying AI engine. This AI (referred to as the GE), has the ability to learn from it's mistakes. It can adapt to new protocol changes and be able to identify proprietary naming conventions used by specific organizations.
 
-## SCOM (in planning)
+## System Center 2012 Injector Interface (in planning)
 System Center is a Microsoft solution to monitor hundreds or thousands of workstations on a network. When a workstation is infected, running slow or is running out of disk space, it will notify a network administrator. When it is finished, the SCOM module will be able to detect when a workstation is sending an infection report (being attacked and infected by Gerbil) and inject an "all clear" message, thereby delaying or removing threat of administrator action against Gerbil.
 
-If another attacker detects that an administrator is attempting to take down the Gerbil-powered attack, it will send massive amounts of packets to SCOM creating fake issues for devices on the network. This will make it difficult to find which devices on the network are actually infecting, slowing down the take-down effort.
+If Gerbil detects that an administrator is attempting to take down the Gerbil-powered attack, it will send massive amounts of packets to SCOM creating fake issues for devices on the network. This will make it difficult to find which devices on the network are actually infecting, slowing down the take-down effort.
 
 ## Power Protection (Implemented, no triggers yet)
 Wake-on-Lan is a mechanism used to turn on computers on your network by sending a special packet over UDP. Should a network administrator attempt to force power-off a Gerbil-infected server, the PP module will spam the network with magic packets to turn it back on. Note that this does not work with virtual machines.
