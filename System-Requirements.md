@@ -13,3 +13,13 @@
 - Wired network connection with static IP
 - 6 GB SDD disk space
 - 8 GB RAM
+
+## Recommended Lab Target Machine Requirements
+- 32-bit processor
+- Windows Server 2008/Windows Vista
+- .NET 4.5
+- 100 MB hard disk space
+- 2 GB RAM
+- **VIRTUAL MACHINE**
+
+* We recommend a virtual machine because Gerbil does posses the capability to destroy boot configurations and critical system files. As such, we suggest that you only run Gerbil in a contained network environment, targeting disposable virtual machines that do not contain sensitive information or critical files.
