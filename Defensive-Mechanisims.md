@@ -45,3 +45,13 @@ If Gerbil detects that it has successfully infected a DHCP server, it wait until
 As an absolute last resort, Gerbil will erase itself by randomly writing to the hard drive location where the executable resided. It will surrender control of any network ports and order routers (infected or not) to kill all remaining packets which have a TTL that has not expired yet.
 
 This option is not available on any node that is infected in Lethal mode or is the ringleader (computer launching the attack).
+
+## BootBomber (in planning)
+Once Gerbil gains access to an administrative account, Gerbil will "bomb" the boot partition of the hard drive. This will make the system unbootable and on some systems will make the hard drive unrecognizable by the BIOS.
+
+## Backup destruction (in planning)
+#### On site backups
+If Gerbil detects a backup location, it will use the Focus Analyzer to mark the device as a high priority target. It will launch a Gerbil-powered attack in Lethal Mode, destroying the device.
+
+#### Off site backups (in planning)
+If Gerbil detects that an off-site solution is used (such as Carbonite), it will attempt to use the API to destroy old backups, and if possible, upload a nuked backup from a node which was infected by Gerbil in Lethal Mode.
