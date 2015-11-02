@@ -42,7 +42,7 @@ Once a Windows or Linux device is infected, it will intentionally lock itself ou
 If Gerbil detects that it has successfully infected a DHCP server, it wait until either all nodes are infected or a "code red" is sent out (administrator is attempting to take down Gerbil attack). Once triggered, it will reassign all network devices in a way that their network addresses overlap, causing network collisions and network access grinding to a halt. In addition, this will confuse routers and smart switches, clogging up the network channels.
 
 ## Seppuku (in planning)
-As an absolute last resort, Gerbil will erase itself by randomly writing to the hard drive location where the executable resided. It will surrender control of any network ports and order routers (infected or not) to kill all remaining packets which have a TTL that has not expired yet.
+As an absolute last resort before an infected node is reclaimed by an administrator, Gerbil will erase itself by randomly writing to the hard drive location where the executable resided. It will surrender control of any network ports and order routers (infected or not) to kill all remaining packets which have a TTL that has not expired yet.
 
 This option is not available on any node that is infected in Lethal mode or is the ringleader (computer launching the attack).
 
