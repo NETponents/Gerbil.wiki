@@ -22,4 +22,4 @@
 - 2 GB RAM
 - **VIRTUAL MACHINE**
 
-* We recommend a virtual machine because Gerbil does posses the capability to destroy boot configurations and critical system files. As such, we suggest that you only run Gerbil in a contained network environment, targeting disposable virtual machines that do not contain sensitive information or critical files.
+We recommend a virtual machine because Gerbil does posses the capability to destroy boot configurations and critical system files. As such, we suggest that you only run Gerbil in a contained network environment, targeting disposable virtual machines that do not contain sensitive information or critical files.
